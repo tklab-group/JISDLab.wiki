@@ -8,3 +8,5 @@
   - JISDの機能
 - Memo
   - JISDの開発メモ
+- Trouble Shooting
+  - JISD関連のバグと対処法のまとめ
