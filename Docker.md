@@ -17,7 +17,7 @@ OS: Debian(Buster)
 - debugspaceディレクトリがすでに設定
 - 各自が任意の場所を指定することもできる
 
-デフォルトのlocal(project root基準)とcontainer(File system root 基準)のパスの対応は以下の通り  
+デフォルトのlocal(project root基準)とcontainer(FileSystem root基準)のパスの対応は以下の通り  
 (docker-compose.ymlのvolumes参照)
 
 |local|container|
