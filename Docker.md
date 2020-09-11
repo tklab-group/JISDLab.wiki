@@ -18,7 +18,7 @@ OS: Debian(Buster)
 - 各自が任意の場所を指定することもできる
 
 デフォルトのlocal(project root基準)とcontainerのパスの対応は以下の通り  
-(docker-compose.ymlのvolumes参照)
+[docker-compose.yml](https://github.com/tklab-group/JISD/blob/master/docker-compose.yml)のvolumes参照)
 
 |local|container|
 |-|-|
