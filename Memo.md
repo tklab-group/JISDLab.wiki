@@ -7,8 +7,8 @@
 
 ## デバッガ本体
 - ImperSD (khiranouchiさんが作ったツール)
-  - isd.exeがうまく動作しない...ProbeJとの接続設定が原因？
-  - Windowsのみで動作
+  - ~~isd.exeがうまく動作しない...ProbeJとの接続設定が原因？~~->[Dokanの問題](https://github.com/tklab-group/mininvasive-khiranouchi/issues/1)でした
+  - Windowsのみで動作(MewdFS内部で使うDokanに依存)
 - jdb (Javaの標準デバッガ)
   - jdbとの通信が必要
 - JDI (Javaのデバッグインターフェース)  ← これを使用 
@@ -25,4 +25,9 @@ Java 11(2020 LTS)を想定
 3. DebuggerのbreakpointをはるsetBreakPointメソッドを実行する．
 4. Debuggerのrunメソッドを実行してデバッグを行う．
 5. DebuggerのgetResultメソッドを実行して結果を受け取る．
+
+## ImperSDの問題点
+- MewdFSとProbeJの通信がボトルネック
+
+## ImperSDとJISDの差異
 
