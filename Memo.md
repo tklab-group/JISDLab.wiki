@@ -30,5 +30,11 @@ Java 11(2020 LTS)を想定
 - MewdFSとProbeJの通信がボトルネック
 
 ## ImperSDとJISDの差異
-- JISD デバッグ情報格納部とデバッガの間に通信が発生しない
-- ImperSD MewdFSとProbeJの通信が発生する
+|||
+|-|-|
+|JISD| ImperSD|
+|breakpointを張ることができる|breakpointを張ることができない(非同期なので)(代わりに観測ポイントを張る)|
+|低侵襲でない(breakpoint毎に通信が発生する)|ProbeJにより低侵襲性は保たれる|
+|マルチプラットホーム|Windowsのみ対応(Dokan依存)|
+|頻繁に通過する行もデバッグ可能|頻繁に通過する行はデバッグできない|
+
