@@ -30,4 +30,5 @@ Java 11(2020 LTS)を想定
 - MewdFSとProbeJの通信がボトルネック
 
 ## ImperSDとJISDの差異
-
+- JISD デバッグ情報格納部とデバッガの間に通信が発生しない
+- ImperSD MewdFSとProbeJの通信が発生する
