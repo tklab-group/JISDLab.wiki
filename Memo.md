@@ -48,4 +48,3 @@ Java 11(2020 LTS)を想定
   - 低侵襲
   - break不可
   - デバッグ情報をファイルシステムで管理
-- JupyterLab + JISD + 
