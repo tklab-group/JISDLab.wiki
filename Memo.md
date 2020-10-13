@@ -40,7 +40,7 @@ Java 11(2020 LTS)を想定
   - 低侵襲でない
   - break可
   - デバッグ情報をメモリ上で管理
-- JupyterLab + JISD + ProbeJ
+- JupyterLab + JISD + ProbeJ(JVMTI)
   - 低侵襲
   - break不可
   - デバッグ情報をメモリ上で管理
