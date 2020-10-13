@@ -26,9 +26,6 @@ Java 11(2020 LTS)を想定
 4. Debuggerのrunメソッドを実行してデバッグを行う．
 5. DebuggerのgetResultメソッドを実行して結果を受け取る．
 
-## ImperSDの問題点
-- MewdFSとProbeJの通信がボトルネック
-
 ## ImperSDとJISDの差異
 |||
 |-|-|
