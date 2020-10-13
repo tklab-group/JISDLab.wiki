@@ -35,3 +35,17 @@ Java 11(2020 LTS)を想定
 |頻繁に通過する行もデバッグ可能|頻繁に通過する行は(完全には)デバッグできない|
 |マルチプラットホーム|Windowsのみ対応(Dokan依存)|
 
+## ロードマップ
+- JupyterLab + JISD(jdb) + JDI
+  - 低侵襲でない
+  - break可
+  - デバッグ情報をメモリ上で管理
+- JupyterLab + JISD + ProbeJ
+  - 低侵襲
+  - break不可
+  - デバッグ情報をメモリ上で管理
+- JupyterLab + ImperSD(MewdFS+ProbeJ)
+  - 低侵襲
+  - break不可
+  - デバッグ情報をファイルシステムで管理
+
