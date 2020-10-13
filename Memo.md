@@ -30,7 +30,7 @@ Java 11(2020 LTS)を想定
 |||
 |-|-|
 |JISD| ImperSD|
-|breakpointを張ることができる|厳密にbreakpointを張ることができない(非同期なので)(代わりに観測ポイントを張る)|
+|breakpointを張ることができる|厳密にbreakpointを張ることができない(通信遅延分breakpointを張る位置がずれる)|
 |低侵襲でない(breakpoint毎に通信が発生する)|ProbeJにより低侵襲性は保たれる|
 |頻繁に通過する行もデバッグ可能|頻繁に通過する行は(完全には)デバッグできない|
 |マルチプラットホーム|Windowsのみ対応(Dokan依存)|
@@ -48,4 +48,4 @@ Java 11(2020 LTS)を想定
   - 低侵襲
   - break不可
   - デバッグ情報をファイルシステムで管理
-
+- JupyterLab + JISD + 
