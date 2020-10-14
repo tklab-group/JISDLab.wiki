@@ -36,7 +36,7 @@ Java 11(2020 LTS)を想定
 |マルチプラットホーム|Windowsのみ対応(Dokanファイルシステム依存)|
 
 ## ロードマップ
-- JupyterLab + JISD(jdb) + JDI (現状)
+- JupyterLab + JISD + JDI (jdb) (現状)
   - 低侵襲でない
   - break可
   - デバッグ情報をメモリ上で管理
