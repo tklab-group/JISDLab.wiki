@@ -1,4 +1,4 @@
-# Welcome to the JISD wiki!
+# Welcome to the JISDLab wiki!
 ## Pages
 - Home
   - このページ
