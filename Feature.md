@@ -1,4 +1,4 @@
-Please see [github Projects](https://github.com/tklab-group/JISD/projects/1) for details.
+Please see [github Projects](https://github.com/tklab-group/JISDLab/projects/1) for details.
 
 ## デバッガとしての機能
 - デバッグを実行する(run)
