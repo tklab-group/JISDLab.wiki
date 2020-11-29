@@ -1,6 +1,10 @@
 Please see [javadoc](https://sakupo.github.io/JISD-doc/) for details.
 ## debug.Debugger
-|main(default="")|options(default="")|host(default="localhost")|port(default=39876)|usesProbeJ(default=false)|
+Debugger()の引数  
+o: 必須  
+-: 不要  
+*: オプション(必須でない)  
+|String main(default="")|String options(default="")|String host(default="localhost")|int port(default=39876)|boolean usesProbeJ(default=false)|
 |-|-|-|-|-|
 |o|o|-|-|*|
 |-|-|o|-|*|
