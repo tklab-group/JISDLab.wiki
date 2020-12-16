@@ -2,6 +2,8 @@
 ## Pages
 - Home
   - このページ
+- Discussion
+  - JISDLabの考察
 - Docker
   - Dockerによる環境構築に関するメモ
 - Feature
