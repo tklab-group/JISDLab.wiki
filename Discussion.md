@@ -49,11 +49,13 @@ JISD: スクリプタブルデバッグ用Java API
 - ステップ実行・実行再開
 
 ## JISDLabの他言語への拡張性
+JISDLabはJavaに最適化されている
 ### JISDLabの構成要素
 - JupyterLab※
   - Python環境※
 - Java用Jupyterカーネル
   - Java環境
+  - Javaにおけるjshellのようなその言語のスクリプタブルな機能が必要になる
 - スクリプタブルデバッグ用API(JISD)
   - デバッグ情報の処理(観測点の設置/観測)(JVMTI/ProbeJ)
   - デバッグ情報の送受信プロトコル(JDWP/Socket)
