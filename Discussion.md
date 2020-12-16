@@ -1,6 +1,6 @@
 # 用語
-JISDLab: Javaのスクリプタブルデバッグ環境  
-JISD: Javaのスクリプタブルデバッグ用API
+JISDLab: Java向けスクリプタブルデバッグ環境  
+JISD: スクリプタブルデバッグ用Java API
 
 # 考察
 ## デバッグ環境としてJupyterLabを用いることについて
