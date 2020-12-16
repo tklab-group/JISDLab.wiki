@@ -54,7 +54,7 @@ JISDLabは多くのJava固有の機能を使用している
 - ※JupyterLabサーバ
   - ※Python環境
 - ※JupyterLabクライアント
-  - ※ユーザインターフェース(Webブラウザ/IDE)
+  - ※WebブラウザやIDE等
 - Java用Jupyterカーネル(IJava)
   - Java環境
   - Javaにおけるjshell,のようなその言語のスクリプタブルな機能が必要になる
