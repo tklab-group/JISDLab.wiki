@@ -53,6 +53,7 @@ JISDLabはJavaに最適化されている
 ### JISDLabの構成要素
 - ※JupyterLab
   - ※Python環境
+  - ユーザインターフェース(Webブラウザ/IDE)
 - Java用Jupyterカーネル
   - Java環境
   - Javaにおけるjshellのようなその言語のスクリプタブルな機能が必要になる
