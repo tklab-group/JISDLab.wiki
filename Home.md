@@ -2,8 +2,6 @@
 ## Pages
 - Home
   - このページ
-- API Documentation
-  - JISDが提供するAPIの説明
 - Docker
   - Dockerによる環境構築に関するメモ
 - Feature
