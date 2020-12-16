@@ -22,7 +22,7 @@ Java 11(2020 LTS)を想定
 ## JISDでのデバッグシナリオ
 1. Debuggerクラスをimportする．
 2. Debuggerのインスタンスを作る．
-3. DebuggerのbreakpointをはるsetBreakPointメソッドを実行する．
+3. DebuggerのbreakpointをはるstopAt/watchメソッドを実行する．
 4. Debuggerのrunメソッドを実行してデバッグを行う．
 5. DebuggerのgetResultメソッドを実行して結果を受け取る．
 
