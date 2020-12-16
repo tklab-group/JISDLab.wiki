@@ -21,6 +21,6 @@ OS: Debian(Buster)
 
 |local|container|
 |-|-|
-|./JISD|/workspaces/JISD/JISD|
+|./JISD|/JISDLab/JISD|
 |./debugspace|/workspaces/debugspace|
 |./sample|/workspaces/sample|
