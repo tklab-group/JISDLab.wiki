@@ -27,7 +27,7 @@ Java 11(2020 LTS)を想定
 5. DebuggerのgetResultメソッドを実行して結果を受け取る．
 
 ## JISDの由来
-Java + Interactive&Imperative + Scriptable + Debugger
+Java + Interactive & Imperative + Scriptable + Debugger
 
 ## ImperSDとJISDの差異
 |||
