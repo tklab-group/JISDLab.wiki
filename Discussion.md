@@ -45,7 +45,7 @@ JISD: スクリプタブルデバッグ用Java API
 ## JISDのパフォーマンスについて
 - JPDAによるデバッグの場合，通常の対話型デバッガと同じ
 ## 環境構築について
-- 環境構築用のdocker-comopse.yml及びDockerFileを用意(マルチプラットホーム)
+- 環境構築用のdocker-compose.yml及びDockerFileを用意(マルチプラットホーム)
 - VSCodeのJupyter拡張機能によりVSCodeでも使用可能
 ## JISDが満たすデバッガ要件
 一般的な対話型デバッガが共通して持つ機能を全て満たす
