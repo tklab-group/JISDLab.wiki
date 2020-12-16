@@ -58,6 +58,7 @@ JISD: スクリプタブルデバッグ用Java API
 ## 環境構築について
 - 環境構築用のdocker-compose.yml及びDockerfileを用意(マルチプラットホーム)
 - VSCodeのJupyter拡張機能によりVSCodeでも使用可能
+- Python環境とJava環境が必要
 
 ## JISDが満たすデバッガ要件
 一般的な対話型デバッガが共通して持つ機能を全て満たす
