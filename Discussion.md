@@ -48,7 +48,7 @@ JISD: スクリプタブルデバッグ用Java API
 - jdbを元にした操作名/記述量の削減
 
 ## JISDのパフォーマンスについて
-- JPDAによるデバッグの場合，
+- JPDAによる(ProbeJを使わない)デバッグの場合，
   - プログラム: 値観測+JDWP通信+DebugResult生成
   - ユーザ: 値観測+JDWP通信+DebugResult生成
 - ProbeJによるデバッグの場合，
