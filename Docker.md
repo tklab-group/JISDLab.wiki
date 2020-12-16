@@ -8,7 +8,7 @@ OS: Debian(Buster)
 - IJavaのカーネル
   - カーネルインストール時にクラスパスの設定を行う
   - 静的解析用にカーネル起動時のクラスパスの設定を行う(https://jupyter-client.readthedocs.io/en/stable/kernels.html#kernel-specs)
-- JISDLabの場所を示す環境変数`JISDLAB_HOME`
+  - JISDLabの場所を示す環境変数`JISDLAB_HOME`が設定される
 ## jshell用クラスパスの設定
 - JISD
 - jdiscript 
