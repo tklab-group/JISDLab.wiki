@@ -1,0 +1,26 @@
+## IDE
+IntelliJ IDEA
+
+## パッケージ管理
+Gradle 6.6  
+JISDフォルダで`gradlew` または　`gradrew.bat`とすれば開発環境が手に入ります  
+gradleタスクの詳細は[JISD/build.gradle](../../JISD/build.gradle)参照
+## 開発者用ライブラリ
+- Lombok
+  - GetterとSetterをアノテーションでかけるため，自分でメソッドを書かなくて良くなる
+  - このままではjavadocに反映されないので一度delombok（Javaファイルの再生成）してからjavadocを生成している
+- Apache Commons IO
+  - Apacheが開発したIO機能の拡張ライブラリ
+- Google Guava
+  - Googleが開発した便利ライブラリ
+- JUnit5
+  - テストライブラリ
+
+## JISD依存ライブラリ
+- Asm9.0
+    - 静的解析
+- org.json
+    - 静的解析用(静的解析データをJSONファイルで扱うため)
+    - Jupyterのkernel.jsonの修正用
+- jdiscript
+    - JDIの実装ライブラリ
