@@ -43,7 +43,7 @@ Java Interactive/Imperative Scriptable Debugger
   - 低侵襲でない
   - break可
   - デバッグ情報をメモリ上で管理
-- JupyterLab + JISD + （ProbeJ or JDI)
+- JupyterLab + JISD + （ProbeJ or JDI) (2020.9以降の方針)
   - ProbeJを使用するときは低侵襲
   - break可能モード（use JDI）と不可能モード(use ProbeJ)で分ける
   - デバッグ情報をメモリ上で管理
