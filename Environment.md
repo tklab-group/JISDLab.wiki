@@ -7,7 +7,7 @@ JISDフォルダで`./gradlew` または　`./gradlew.bat`とすれば開発環�
 gradleタスクの詳細は[JISD/build.gradle](https://github.com/tklab-group/JISDLab/blob/master/JISD/build.gradle)を参照
 ## 開発者用ライブラリ
 - Lombok
-  - GetterとSetterをアノテーションでかけるため，自分でメソッドを書かなくて良くなる
+  - GetterとSetterをアノテーションで記述できるため，自分でそれらのメソッドを書かなくて良くなる
   - このままではjavadocに反映されないので一度delombok（Javaファイルの再生成）してからjavadocを生成している
 - Apache Commons IO
   - Apacheが開発したIO機能の拡張ライブラリ
