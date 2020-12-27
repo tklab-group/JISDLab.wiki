@@ -6,10 +6,12 @@
   - JISDLabの考察
 - Docker
   - Dockerによる環境構築に関するメモ
+- Environment
+  - JISDの開発環境に関するメモ
 - Feature
   - JISDの機能
 - Memo
-  - JISDの開発メモ
+  - JISDの雑多な開発メモ
 - Performance
   - JISDの実行性能
 - Trouble Shooting
