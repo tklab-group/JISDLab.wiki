@@ -3,7 +3,7 @@ IntelliJ IDEA
 
 ## パッケージ管理
 Gradle 6.6  
-JISDフォルダで`gradlew` または　`gradrew.bat`とすれば開発環境が手に入ります  
+JISDフォルダで`./gradlew` または　`./gradlew.bat`とすれば開発環境が手に入ります  
 gradleタスクの詳細は[JISD/build.gradle](https://github.com/tklab-group/JISDLab/blob/master/JISD/build.gradle)を参照
 ## 開発者用ライブラリ
 - Lombok
