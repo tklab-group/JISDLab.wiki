@@ -29,7 +29,7 @@ Java 11(2020 LTS)を想定
 #### JISDの由来
 Java Interactive/Imperative Scriptable Debugger
 
-## ImperSDとJISDの差異
+## ImperSDとJISDの差異(2020.9時点)
 |||
 |-|-|
 |JISD| ImperSD|
