@@ -39,7 +39,7 @@ Java Interactive/Imperative Scriptable Debugger
 |マルチプラットホーム|Windowsのみ対応(Dokanファイルシステム依存)|
 
 ## ロードマップ
-- JupyterLab + JISD + JDI (jdb) (現状)
+- JupyterLab + JISD + JDI (jdb) (2020.9時点の方針)
   - 低侵襲でない
   - break可
   - デバッグ情報をメモリ上で管理
