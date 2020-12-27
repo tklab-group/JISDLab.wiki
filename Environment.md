@@ -4,7 +4,7 @@ IntelliJ IDEA
 ## パッケージ管理
 Gradle 6.6  
 JISDフォルダで`gradlew` または　`gradrew.bat`とすれば開発環境が手に入ります  
-gradleタスクの詳細は[JISD/build.gradle](../../JISD/build.gradle)参照
+gradleタスクの詳細は[JISD/build.gradle](https://github.com/tklab-group/JISDLab/blob/master/JISD/build.gradle)参照
 ## 開発者用ライブラリ
 - Lombok
   - GetterとSetterをアノテーションでかけるため，自分でメソッドを書かなくて良くなる
