@@ -100,5 +100,3 @@ JISDLabは多くのJava固有の機能を使用している
 ## 対話型デバッガ（GDB/JDB)との比較
 ## リアクティブ型SD(MZTake)との比較
 ## 命令型SD(ImperSD)との比較
-
-To Be Continued...
