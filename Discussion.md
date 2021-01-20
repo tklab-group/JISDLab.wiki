@@ -82,7 +82,7 @@ JISDLabは多くのJava固有の機能を使用している
   - ※WebブラウザやIDE等
 - Java用Jupyterカーネル(IJava)
   - Java環境
-  - Javaにおけるjshell,のようなその言語のスクリプタブルな機能が必要になる
+  - Javaにおけるjshell,のようなその言語の対話的な実行環境が必要になる
 - スクリプタブルデバッグ用API(JISD)
   - デバッグ情報の処理(観測点の設置/観測)(JVMTI/ProbeJ)
   - デバッグ情報の送受信プロトコル(JDWP/Socket)
