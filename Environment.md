@@ -2,7 +2,8 @@ JISDを開発するときに使用していた環境について書きます
 
 ## IDE
 IntelliJ IDEA
-
+## JDK Version
+11
 ## パッケージ管理
 Gradle 6.6  
 JISDフォルダで`./gradlew` または　`./gradlew.bat`とすれば開発環境が手に入ります  
