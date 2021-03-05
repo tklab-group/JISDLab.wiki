@@ -3,11 +3,15 @@
 - Home
   - このページ
 - Discussion
-  - JISDLabの考察
+  - JISDLabの雑多な考察
 - Docker
   - Dockerによる環境構築に関するメモ
 - Environment
   - JISDの開発環境に関するメモ
+- Evaluation
+  - JISDLabの評価方法
+- FAQ
+  - JISDLabのよくある質問
 - Feature
   - JISDの機能
 - Memo
