@@ -15,7 +15,7 @@ OS: Debian(Buster)
 - 任意のデバッグ対象となるクラス
   - 各自が手動で設定
 ## Docker環境とlocal環境とのファイルの同期
-- [docker-compose.yml](https://github.com/tklab-group/JISDLab/blob/master/docker-compose.yml)のvolumesに記載したディレクトリ内のものは同期される
+- [docker-compose.yaml](https://github.com/tklab-group/JISDLab/blob/master/docker-compose.yaml)のvolumesに記載したディレクトリ内のものは同期される
 - debugspaceディレクトリがすでに設定
 - 各自が任意の場所を指定することもできる
 
