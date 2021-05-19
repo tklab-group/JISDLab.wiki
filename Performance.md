@@ -3,6 +3,7 @@
 ```java
 int var1 = 0;
 int N = 1000;
+// start
 for (int i = 0; i < N; i++) {
   var1++;
   try {
@@ -11,6 +12,7 @@ for (int i = 0; i < N; i++) {
     e.printStackTrace();
   }
 }
+// end
 ```
 
 5回計測し，平均をとる(ms/回)
