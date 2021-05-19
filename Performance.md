@@ -1,6 +1,7 @@
 # 実行性能
 サンプルプログラム
 ```java
+int var1 = 0;
 int N = 1000;
 for (int i = 0; i < N; i++) {
   var1++;
