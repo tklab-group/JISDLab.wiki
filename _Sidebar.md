@@ -11,5 +11,6 @@
 #### For researchers
 - [FAQ](FAQ)
 - [Evaluation](Evaluation)
+- [Performance](Performance)
 - [Discussion](Discussion)
 - [Memo](Memo)
