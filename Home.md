@@ -1,22 +1,26 @@
 # Welcome to the JISDLab wiki!
-## Pages
+## Getting Started 
 - Home
   - このページ
-- Discussion
-  - JISDLabの雑多な考察
+
+## For developers
 - Docker
   - Dockerによる環境構築に関するメモ
 - Environment
   - JISDの開発環境に関するメモ
-- Evaluation
-  - JISDLabの評価方法
-- FAQ
-  - JISDLabのよくある質問
 - Feature
   - JISDの機能
-- Memo
-  - JISDの雑多な開発メモ
-- Performance
-  - JISDの実行性能
 - Trouble Shooting
   - JISD関連のバグと対処法のまとめ
+
+## For researchers
+- FAQ
+  - JISDLabのよくある質問
+- Evaluation
+  - JISDLabの評価方法
+- Performance
+  - JISDの実行性能
+- Discussion
+  - JISDLabの雑多な考察
+- Memo
+  - JISDの雑多な開発メモ
