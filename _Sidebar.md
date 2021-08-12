@@ -6,7 +6,7 @@
 - [Docker](Docker)
 - [Environment](Environment)
 - [Feature](Feature)
-- [Trouble Shooting](Trouble Shooting)
+- [Trouble Shooting](Trouble_Shooting)
 
 #### For researchers
 - [FAQ](FAQ)
