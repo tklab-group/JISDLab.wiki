@@ -1,15 +1,15 @@
 #### Getting Started
-[Home](Home)
+- [Home](Home)
 
 
 #### For developers
-[Docker](Docker)
-[Environment](Environment)
-[Feature](Feature)
-[Trouble Shooting](Trouble Shooting)
+- [Docker](Docker)
+- [Environment](Environment)
+- [Feature](Feature)
+- [Trouble Shooting](Trouble Shooting)
 
 #### For researchers
-[FAQ](FAQ)
-[Evaluation](Evaluation)
-[Discussion](Discussion)
-[Memo](Memo)
+- [FAQ](FAQ)
+- [Evaluation](Evaluation)
+- [Discussion](Discussion)
+- [Memo](Memo)
