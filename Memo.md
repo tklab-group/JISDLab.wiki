@@ -1,4 +1,4 @@
-# Memo
+# 開発初期のMemo
 ## JypyterLabでJavaを扱う方法
 - [IJava](https://github.com/SpencerPark/IJava) (Java >= 9) ← これを使用 
   - 内部でjshellを使っている
