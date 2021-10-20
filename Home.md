@@ -18,8 +18,6 @@
   - JISDLabのよくある質問
 - Evaluation
   - JISDLabの評価方法
-- Performance
-  - JISDの実行性能
 - Discussion
   - JISDLabの雑多な考察
 - Memo
