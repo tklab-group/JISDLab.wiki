@@ -9,7 +9,7 @@
 - [Trouble Shooting](Trouble-Shooting)
 
 #### For researchers
-- [FAQ](FAQ)
+- [Related Research](Related Research)
 - [Evaluation](Evaluation)
 - [Discussion](Discussion)
 - [Memo](Memo)
