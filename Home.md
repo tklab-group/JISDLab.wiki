@@ -15,7 +15,7 @@
 
 ## For researchers
 - Related Research
-  - JISDLabの関連研究
+  - 関連研究
 - Evaluation
   - JISDLabの評価方法
 - Discussion
