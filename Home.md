@@ -14,8 +14,8 @@
   - JISD関連のバグと対処法のまとめ
 
 ## For researchers
-- FAQ
-  - JISDLabのよくある質問
+- Related Research
+  - JISDLabの関連研究
 - Evaluation
   - JISDLabの評価方法
 - Discussion
