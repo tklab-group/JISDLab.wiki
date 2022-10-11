@@ -5,6 +5,7 @@
 ## Time Travel Debugging/全知全能デバッグ
 ## Fault Localization
 - iFL
+## Defects4J Dissection
 ## どこでもリプレイ
 - 操作を記録してコマンド化
 - コマンドを再生するだけで状況再現ができる
@@ -17,3 +18,5 @@
 - 「操作を記録して再生する」が共通点
 ## CTF writeup/tutorial
 - 「他人の状況を手元で再現したい動機」のデバッグ以外の例
+## 教育用ツール
+- 「デバッグの理論と実践」におけるTRAFFIC原則を実践するためのデモ
